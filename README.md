@@ -36,11 +36,11 @@ The GitHub Actions workflow tests and builds all three applications, then publis
 
 Live demos:
 
-- [The Reading Room](https://grimsyntaxcloud.github.io/angular-showcase/reading-room/)
-- [Grade Lab](https://grimsyntaxcloud.github.io/angular-showcase/grade-lab/)
-- [Opus](https://grimsyntaxcloud.github.io/angular-showcase/opus/)
+- [The Reading Room](https://andresmacias-dev.github.io/angular-showcase/reading-room/)
+- [Grade Lab](https://andresmacias-dev.github.io/angular-showcase/grade-lab/)
+- [Opus](https://andresmacias-dev.github.io/angular-showcase/opus/)
 
-The new public repository is [GrimSyntaxCloud/angular-showcase](https://github.com/GrimSyntaxCloud/angular-showcase).
+The new public repository is [andresmacias-dev/angular-showcase](https://github.com/andresmacias-dev/angular-showcase).
 
 Do not copy this workflow into `web-425` without reconciling its existing redirect workflow. No Azure resources, databases, paid APIs, paid fonts, external UI libraries, or subscriptions are required. GitHub's hosting policies and free usage limits still apply.
 
